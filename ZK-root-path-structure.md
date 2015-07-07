@@ -28,7 +28,7 @@
               |           |-- hits
               |           |-- miss
               |
-              |-- cache_lock
+              |-- cache_leader
                   |-- server1-0001
                   |-- server2-0002
 
