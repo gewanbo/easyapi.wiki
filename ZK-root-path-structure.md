@@ -29,7 +29,10 @@
               |           |-- miss
               |
               |-- cache_leader
-                  |-- server1-0001
-                  |-- server2-0002
-
-
+              |   |-- server1-0001
+              |   |-- server2-0002
+              |
+              |-- settings
+              |   |-- servers
+              |   |-- clients
+              |
